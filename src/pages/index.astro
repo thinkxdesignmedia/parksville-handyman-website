@@ -102,16 +102,16 @@ const canonicalUrl = new URL('/', Astro.url).href;
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
         <div>
-          <p class="text-4xl font-bold text-orange-600 mb-2">100+</p>
-          <p class="text-slate-600">Happy customers across the Island</p>
+          <p class="text-4xl font-bold text-orange-600 mb-2">Island</p>
+          <p class="text-slate-600">Parksville, Qualicum Beach and Oceanside</p>
         </div>
         <div>
           <p class="text-4xl font-bold text-orange-600 mb-2">Fast</p>
-          <p class="text-slate-600">Free estimates. Often same-week service.</p>
+          <p class="text-slate-600">Free estimates. Call us about timing.</p>
         </div>
         <div>
           <p class="text-4xl font-bold text-orange-600 mb-2">Local</p>
-          <p class="text-slate-600">Serving Parksville since {config.yearEstablished}</p>
+          <p class="text-slate-600">Locally operated, serving the Island</p>
         </div>
       </div>
     </div>
@@ -129,11 +129,11 @@ const canonicalUrl = new URL('/', Astro.url).href;
         </div>
         <div>
           <h3 class="text-lg font-bold mb-3 text-slate-900">Do you do emergency repairs?</h3>
-          <p class="text-slate-600 mb-4">Yes. Call us about same-day or next-day service for urgent jobs like water damage, broken doors, or storm damage.</p>
+          <p class="text-slate-600 mb-4">Call us about urgent jobs like water damage, broken doors, or storm damage. We'll tell you what we can do and when.</p>
         </div>
         <div>
-          <h3 class="text-lg font-bold mb-3 text-slate-900">Are you licensed and insured?</h3>
-          <p class="text-slate-600 mb-4">Yes. We carry full liability insurance. Certain jobs require licensed contractors — we'll let you know upfront.</p>
+          <h3 class="text-lg font-bold mb-3 text-slate-900">Do I need a licensed tradesperson?</h3>
+          <p class="text-slate-600 mb-4">Certain jobs require licensed trades. We'll tell you upfront if yours does.</p>
         </div>
         <div>
           <h3 class="text-lg font-bold mb-3 text-slate-900">What's your service area?</h3>
@@ -147,7 +147,7 @@ const canonicalUrl = new URL('/', Astro.url).href;
   <section id="quote-form" class="bg-orange-50 py-16 md:py-20">
     <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold mb-4 text-center">Get a Free Estimate</h2>
-      <p class="text-center text-slate-600 mb-8">Tell us what you need fixed. We'll get back to you within 24 hours.</p>
+      <p class="text-center text-slate-600 mb-8">Tell us what you need fixed. We'll get back to you as soon as we can.</p>
       <div id="quote-form-status"></div>
       <form id="quote-form-element" action="/api/quote" method="POST" class="space-y-4">
         <input
@@ -203,7 +203,7 @@ const canonicalUrl = new URL('/', Astro.url).href;
           Get a Free Estimate
         </button>
         <p class="text-xs text-slate-500 text-center">
-          We'll reach out within 24 hours. No spam, ever.
+          We'll reach out as soon as we can. No spam, ever.
         </p>
       </form>
       <script>
@@ -221,7 +221,7 @@ const canonicalUrl = new URL('/', Astro.url).href;
             const data = await response.json();
 
             if (response.ok) {
-              statusDiv!.innerHTML = '<div class="form-success">✓ Quote request submitted! We\'ll contact you within 24 hours.</div>';
+              statusDiv!.innerHTML = '<div class="form-success">✓ Quote request submitted! We\'ll be in touch soon.</div>';
               form.reset();
               if (window.turnstile) {
                 window.turnstile.reset();

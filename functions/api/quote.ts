@@ -120,7 +120,7 @@ export const onRequest: PagesFunction = async (context) => {
     // 9. Console log for monitoring
     console.log('Quote submitted:', { name, service, emailSent, kvKey });
 
-    return successResponse('Quote request submitted. We will contact you within 24 hours.');
+    return successResponse('Quote request submitted. We'll be in touch soon.');
   } catch (error) {
     console.error('Form submission error:', error);
     return errorResponse('Internal server error', 500);

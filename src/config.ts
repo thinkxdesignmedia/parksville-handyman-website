@@ -7,7 +7,6 @@ export const config = {
 
   // Location info
   serviceAreas: ['Parksville', 'Qualicum Beach', 'Oceanside'],
-  yearEstablished: 2024,
 
   // Site metadata
   siteTitle: 'Parksville Handyman | Local Handyman Services',
@@ -24,7 +23,7 @@ export const config = {
 export const pages = {
   home: {
     title: 'Handyman Services in Parksville & Qualicum Beach',
-    description: 'Trusted local handyman in Parksville, Qualicum Beach & Oceanside for deck repair, drywall, gutter cleaning, fence repair, and more. Free estimates. Same-week service available.',
+    description: 'Trusted local handyman in Parksville, Qualicum Beach & Oceanside for deck repair, drywall, gutter cleaning, fence repair, and more. Free estimates.',
     keyword: 'handyman parksville',
   },
   services: {
